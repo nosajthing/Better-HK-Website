@@ -1,0 +1,219 @@
+{
+  "metadata": {
+    "title": "Better | 香港顶级保险方案",
+    "description": "Better 为香港高净值人士提供个性化的健康、人寿及储蓄保险方案。由新领域集团支持。"
+  },
+  "navigation": {
+    "home": "首页",
+    "about": "关于我们",
+    "solutions": "保险方案",
+    "careers": "职业机会",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "headline": "卓越人生 卓越保障",
+    "subheadline": "专为尊贵客户设计的个性化保险方案。由新领域集团及香港投资公司支持。",
+    "cta": "预约咨询"
+  },
+  "valueProps": {
+    "title": "为何选择 Better",
+    "subtitle": "建立在信任、专业和个性化关怀之上的合作伙伴关系",
+    "backing": {
+      "title": "卓越支持",
+      "description": "由香港领先医疗保健集团新领域集团支持，获香港投资公司投资。"
+    },
+    "service": {
+      "title": "尊贵服务",
+      "description": "专属顾问提供个性化关注，在您的旅程中提供全面支援。"
+    },
+    "access": {
+      "title": "优质选择",
+      "description": "独家提供香港顶尖保险公司的产品，精心挑选以满足您的独特需求。"
+    },
+    "holistic": {
+      "title": "全面规划",
+      "description": "综合财务健康方案，将保障与您的长期目标相结合。"
+    }
+  },
+  "solutions": {
+    "title": "保险方案",
+    "subtitle": "根据您的生活方式量身定制的全面保障",
+    "health": {
+      "title": "健康保险",
+      "description": "优质医疗保障，让您和家人获得世界级医疗服务和全面保护。",
+      "cta": "探索健康方案"
+    },
+    "life": {
+      "title": "人寿保险",
+      "description": "以精心设计的人寿保险方案，保障您的传承，守护您所爱的人。",
+      "cta": "探索人寿方案"
+    },
+    "savings": {
+      "title": "储蓄与投资",
+      "description": "透过精密的储蓄和投资连结产品，建立和保护您的财富。",
+      "cta": "探索储蓄方案"
+    }
+  },
+  "partners": {
+    "title": "合作伙伴",
+    "subtitle": "与香港最值得信赖的保险公司合作"
+  },
+  "cta": {
+    "title": "准备开始了吗？",
+    "subtitle": "与我们的团队联系，获取个性化咨询。",
+    "button": "联系我们",
+    "whatsapp": "WhatsApp",
+    "wechat": "微信"
+  },
+  "about": {
+    "title": "关于 Better",
+    "subtitle": "您值得信赖的财务保障合作伙伴",
+    "story": {
+      "title": "我们的故事",
+      "p1": "Better 创立的愿景很简单：为香港尊贵的客户提供符合其卓越标准的保险方案。",
+      "p2": "作为新领域集团的成员，获香港投资公司支持，我们结合了成熟医疗机构的实力与您应得的个性化服务。",
+      "p3": "我们的方法简单而深刻：了解您的独特需求，从顶尖保险公司中挑选方案，并提供超越期望的持续支援。"
+    },
+    "mission": {
+      "title": "我们的使命",
+      "description": "透过个性化的保障方案带来安心，让客户能够专注于最重要的事情。"
+    },
+    "values": {
+      "title": "我们的价值观",
+      "integrity": {
+        "title": "诚信",
+        "description": "始终以客户利益为先的透明建议。"
+      },
+      "excellence": {
+        "title": "卓越",
+        "description": "每次互动都坚持最高标准。"
+      },
+      "partnership": {
+        "title": "合作",
+        "description": "建立在信任和共同成功基础上的长期关系。"
+      }
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "我们在这里帮助您找到合适的保障",
+    "form": {
+      "name": "姓名",
+      "namePlaceholder": "请输入您的姓名",
+      "contact": "电话或邮箱",
+      "contactPlaceholder": "我们如何联系您？",
+      "preferredMethod": "首选联系方式",
+      "whatsapp": "WhatsApp",
+      "wechat": "微信",
+      "call": "电话",
+      "message": "留言（选填）",
+      "messagePlaceholder": "告诉我们您的需求...",
+      "submit": "预约咨询",
+      "submitting": "提交中..."
+    },
+    "alternative": {
+      "title": "或直接联系我们",
+      "whatsapp": "WhatsApp 对话",
+      "wechat": "扫描微信二维码"
+    },
+    "trust": {
+      "response": "我们通常在24小时内回复",
+      "confidential": "您的资料将严格保密"
+    }
+  },
+  "footer": {
+    "company": "Better 保险经纪有限公司",
+    "backing": "新领域集团成员",
+    "license": "获香港保险业监管局发牌",
+    "links": {
+      "privacy": "隐私政策",
+      "terms": "服务条款"
+    },
+    "copyright": "版权所有。"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "lastUpdated": "最后更新"
+  },
+  "terms": {
+    "title": "服务条款",
+    "lastUpdated": "最后更新"
+  },
+  "careers": {
+    "title": "加入我们的团队",
+    "subtitle": "在香港顶级保险经纪公司建立卓越事业。由行业领袖支持，获得最佳资源。",
+    "cta": {
+      "primary": "立即申请",
+      "secondary": "了解更多"
+    },
+    "whyJoin": {
+      "title": "为何选择 Better",
+      "subtitle": "加入重视卓越、奖励表现并投资于您成功的团队。",
+      "benefits": {
+        "income": {
+          "title": "无上限收入潜力",
+          "description": "行业领先的佣金结构，无限收入潜力。您的成功直接转化为您的收入。"
+        },
+        "training": {
+          "title": "世界级培训",
+          "description": "全面的入职培训和持续专业发展。获取高级销售培训和行业认证。"
+        },
+        "support": {
+          "title": "专业支援",
+          "description": "全面的后勤支援、合规指导和协作团队环境，让您专注于增长。"
+        },
+        "recognition": {
+          "title": "认可与奖励",
+          "description": "基于绩效的激励、成就奖项和在我们组织内成长的独家机会。"
+        },
+        "flexibility": {
+          "title": "工作生活平衡",
+          "description": "灵活的工作安排，让您在发展业务的同时保持理想的生活方式。"
+        },
+        "commission": {
+          "title": "优质产品",
+          "description": "接触香港领先保险公司和客户信任及重视的优质产品。"
+        }
+      }
+    },
+    "backing": {
+      "title": "由行业领袖支持",
+      "description": "作为新领域集团的一部分并获香港投资公司支持，您将拥有知名机构的信誉和资源。",
+      "nfg": {
+        "title": "新领域集团",
+        "description": "香港领先的医疗保健公司，为您的成功奠定基础。"
+      },
+      "hkic": {
+        "title": "香港投资公司投资",
+        "description": "由香港投资公司支持，确保稳定和增长机会。"
+      }
+    },
+    "process": {
+      "title": "您的成功之路",
+      "subtitle": "我们简单而全面的入职流程为您的长期成功奠定基础",
+      "steps": {
+        "step1": {
+          "title": "初步咨询",
+          "description": "与我们的团队会面，讨论您的目标、经验以及 Better 如何帮助您取得成功。"
+        },
+        "step2": {
+          "title": "培训与许可",
+          "description": "完成我们的综合培训计划，并在我们的全力支持下获得必要的许可。"
+        },
+        "step3": {
+          "title": "入职培训",
+          "description": "获取所有工具、资源和支援，开始建立您的业务。"
+        },
+        "step4": {
+          "title": "启动与成长",
+          "description": "开始为客户服务，获得持续的指导、支持和晋升机会。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "准备好建立您的未来了吗？",
+      "description": "加入一个投资于您成功的团队。迈出卓越事业的第一步。",
+      "button": "开始申请"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "careers": {
+    "title": "加入我們的團隊",
+    "subtitle": "在香港頂級保險經紀公司建立卓越事業。由行業領袖支持，獲得最佳資源。",
+    "cta": {
+      "primary": "立即申請",
+      "secondary": "了解更多"
+    },
+    "whyJoin": {
+      "title": "為何選擇 Better",
+      "subtitle": "加入重視卓越、獎勵表現並投資於您成功的團隊。",
+      "benefits": {
+        "income": {
+          "title": "無上限收入潛力",
+          "description": "行業領先的佣金結構，無限收入潛力。您的成功直接轉化為您的收入。"
+        },
+        "training": {
+          "title": "世界級培訓",
+          "description": "全面的入職培訓和持續專業發展。獲取高級銷售培訓和行業認證。"
+        },
+        "support": {
+          "title": "專業支援",
+          "description": "全面的後勤支援、合規指導和協作團隊環境，讓您專注於增長。"
+        },
+        "recognition": {
+          "title": "認可與獎勵",
+          "description": "基於績效的激勵、成就獎項和在我們組織內成長的獨家機會。"
+        },
+        "flexibility": {
+          "title": "工作生活平衡",
+          "description": "靈活的工作安排，讓您在發展業務的同時保持理想的生活方式。"
+        },
+        "commission": {
+          "title": "優質產品",
+          "description": "接觸香港領先保險公司和客戶信任及重視的優質產品。"
+        }
+      }
+    },
+    "backing": {
+      "title": "由行業領袖支持",
+      "description": "作為新領域集團的一部分並獲香港投資公司支持，您將擁有知名機構的信譽和資源。",
+      "nfg": {
+        "title": "新領域集團",
+        "description": "香港領先的醫療保健公司，為您的成功奠定基礎。"
+      },
+      "hkic": {
+        "title": "香港投資公司投資",
+        "description": "由香港投資公司支持，確保穩定和增長機會。"
+      }
+    },
+    "process": {
+      "title": "您的成功之路",
+      "subtitle": "我們簡單而全面的入職流程為您的長期成功奠定基礎",
+      "steps": {
+        "step1": {
+          "title": "初步諮詢",
+          "description": "與我們的團隊會面，討論您的目標、經驗以及 Better 如何幫助您取得成功。"
+        },
+        "step2": {
+          "title": "培訓與許可",
+          "description": "完成我們的綜合培訓計劃，並在我們的全力支持下獲得必要的許可。"
+        },
+        "step3": {
+          "title": "入職培訓",
+          "description": "獲取所有工具、資源和支援，開始建立您的業務。"
+        },
+        "step4": {
+          "title": "啟動與成長",
+          "description": "開始為客戶服務，獲得持續的指導、支持和晉升機會。"
+        }
+      }
+    },
+    "finalCta": {
+      "title": "準備好建立您的未來了嗎？",
+      "description": "加入一個投資於您成功的團隊。邁出卓越事業的第一步。",
+      "button": "開始申請"
+    }
+  }
+}

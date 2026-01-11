@@ -1,0 +1,219 @@
+{
+  "metadata": {
+    "title": "Better | Premium Insurance Solutions for Hong Kong",
+    "description": "Better provides personalized health, life, and savings insurance solutions for high net worth individuals in Hong Kong. Backed by New Frontier Group."
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "solutions": "Solutions",
+    "careers": "Careers",
+    "contact": "Contact"
+  },
+  "hero": {
+    "headline": "Exceptional Protection for Exceptional Lives",
+    "subheadline": "Personalized insurance solutions designed for discerning individuals. Backed by New Frontier Group and HKIC.",
+    "cta": "Start Your Consultation"
+  },
+  "valueProps": {
+    "title": "Why Choose Better",
+    "subtitle": "A partnership built on trust, expertise, and personalized care",
+    "backing": {
+      "title": "Backed by Excellence",
+      "description": "Supported by New Frontier Group, a leading Hong Kong healthcare company invested by HKIC."
+    },
+    "service": {
+      "title": "White-Glove Service",
+      "description": "Dedicated advisors providing personalized attention and comprehensive support throughout your journey."
+    },
+    "access": {
+      "title": "Premium Access",
+      "description": "Exclusive access to products from Hong Kong's leading insurers, curated to meet your unique needs."
+    },
+    "holistic": {
+      "title": "Holistic Planning",
+      "description": "Comprehensive financial wellness approach, integrating protection with your long-term goals."
+    }
+  },
+  "solutions": {
+    "title": "Our Solutions",
+    "subtitle": "Comprehensive coverage tailored to your lifestyle",
+    "health": {
+      "title": "Health Insurance",
+      "description": "Premium medical coverage providing access to world-class healthcare and comprehensive protection for you and your family.",
+      "cta": "Explore Health Solutions"
+    },
+    "life": {
+      "title": "Life Insurance",
+      "description": "Secure your legacy and protect your loved ones with thoughtfully designed life insurance solutions.",
+      "cta": "Explore Life Solutions"
+    },
+    "savings": {
+      "title": "Savings & Investment",
+      "description": "Build and preserve wealth with sophisticated savings and investment-linked products.",
+      "cta": "Explore Savings Solutions"
+    }
+  },
+  "partners": {
+    "title": "Our Partners",
+    "subtitle": "Working with Hong Kong's most trusted insurers"
+  },
+  "cta": {
+    "title": "Ready to Get Started?",
+    "subtitle": "Connect with our team for a personalized consultation.",
+    "button": "Contact Us",
+    "whatsapp": "WhatsApp",
+    "wechat": "WeChat"
+  },
+  "about": {
+    "title": "About Better",
+    "subtitle": "Your trusted partner in financial protection",
+    "story": {
+      "title": "Our Story",
+      "p1": "Better was founded with a singular vision: to provide Hong Kong's discerning individuals with insurance solutions that match their exceptional standards.",
+      "p2": "As part of the New Frontier Group family, backed by HKIC, we combine the strength of an established healthcare institution with the personalized service you deserve.",
+      "p3": "Our approach is simple yet profound: understand your unique needs, curate solutions from leading insurers, and provide ongoing support that exceeds expectations."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "To deliver peace of mind through personalized protection solutions, enabling our clients to focus on what matters most."
+    },
+    "values": {
+      "title": "Our Values",
+      "integrity": {
+        "title": "Integrity",
+        "description": "Transparent advice that always puts your interests first."
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "Uncompromising standards in every interaction."
+      },
+      "partnership": {
+        "title": "Partnership",
+        "description": "Long-term relationships built on trust and mutual success."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to help you find the right protection",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Enter your name",
+      "contact": "Phone or Email",
+      "contactPlaceholder": "How can we reach you?",
+      "preferredMethod": "Preferred Contact Method",
+      "whatsapp": "WhatsApp",
+      "wechat": "WeChat",
+      "call": "Phone Call",
+      "message": "Message (Optional)",
+      "messagePlaceholder": "Tell us about your needs...",
+      "submit": "Request Consultation",
+      "submitting": "Submitting..."
+    },
+    "alternative": {
+      "title": "Or reach us directly",
+      "whatsapp": "Chat on WhatsApp",
+      "wechat": "Scan WeChat QR Code"
+    },
+    "trust": {
+      "response": "We typically respond within 24 hours",
+      "confidential": "Your information is kept strictly confidential"
+    }
+  },
+  "footer": {
+    "company": "Better Insurance Brokers Limited",
+    "backing": "Part of New Frontier Group",
+    "license": "Licensed by the Insurance Authority of Hong Kong",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "copyright": "All rights reserved."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated"
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated"
+  },
+  "careers": {
+    "title": "Join Our Team",
+    "subtitle": "Build an exceptional career with Hong Kong's premier insurance brokerage. Backed by industry leaders, supported by the best.",
+    "cta": {
+      "primary": "Apply Now",
+      "secondary": "Learn More"
+    },
+    "whyJoin": {
+      "title": "Why Join Better",
+      "subtitle": "Join a team that values excellence, rewards performance, and invests in your success.",
+      "benefits": {
+        "income": {
+          "title": "Uncapped Earning Potential",
+          "description": "Industry-leading commission structure with unlimited earning potential. Your success directly translates to your income."
+        },
+        "training": {
+          "title": "World-Class Training",
+          "description": "Comprehensive onboarding and ongoing professional development. Access to advanced sales training and industry certifications."
+        },
+        "support": {
+          "title": "Dedicated Support",
+          "description": "Full back-office support, compliance guidance, and a collaborative team environment that enables you to focus on growth."
+        },
+        "recognition": {
+          "title": "Recognition & Rewards",
+          "description": "Performance-based incentives, achievement awards, and exclusive opportunities to grow within our organization."
+        },
+        "flexibility": {
+          "title": "Work-Life Balance",
+          "description": "Flexible working arrangements that allow you to build your business while maintaining the lifestyle you desire."
+        },
+        "commission": {
+          "title": "Premium Products",
+          "description": "Access to Hong Kong's leading insurers and premium products that your clients trust and value."
+        }
+      }
+    },
+    "backing": {
+      "title": "Backed by Industry Leaders",
+      "description": "As part of New Frontier Group and backed by HKIC, you'll have the credibility and resources of established institutions behind you.",
+      "nfg": {
+        "title": "New Frontier Group",
+        "description": "A leading Hong Kong healthcare company providing the foundation for your success."
+      },
+      "hkic": {
+        "title": "HKIC Investment",
+        "description": "Supported by Hong Kong Investment Corporation, ensuring stability and growth opportunities."
+      }
+    },
+    "process": {
+      "title": "Your Path to Success",
+      "subtitle": "Our simple yet comprehensive onboarding process sets you up for long-term success",
+      "steps": {
+        "step1": {
+          "title": "Initial Consultation",
+          "description": "Meet with our team to discuss your goals, experience, and how Better can help you achieve success."
+        },
+        "step2": {
+          "title": "Training & Licensing",
+          "description": "Complete our comprehensive training program and obtain necessary licenses with our full support."
+        },
+        "step3": {
+          "title": "Onboarding",
+          "description": "Get set up with all the tools, resources, and support you need to start building your business."
+        },
+        "step4": {
+          "title": "Launch & Grow",
+          "description": "Begin serving clients with ongoing mentorship, support, and opportunities for advancement."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Ready to Build Your Future?",
+      "description": "Join a team that invests in your success. Take the first step toward an exceptional career.",
+      "button": "Start Your Application"
+    }
+  }
+}
